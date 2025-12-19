@@ -1,0 +1,2 @@
+# TugasSIC
+Klasifikasi SVM Data 
